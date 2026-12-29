@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   var more = document.querySelector('[aria-controls="more-work"]');
   if (more) {
-    set(more, false);
+    set(more, true);   // all projects show first
     more.addEventListener('click', function () {   // "Show less" brings the visitor back to the button
       if (more.getAttribute('aria-expanded') === 'false') more.scrollIntoView({ block: 'center' });
     });
